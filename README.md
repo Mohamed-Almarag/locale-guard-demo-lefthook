@@ -43,6 +43,10 @@ pre-push:
 and `locale-guard-cli` are dev dependencies, and Lefthook sets up the hooks when
 you run `npm install`.
 
+In your own project, `npx locale-guard-cli --init` can write `.localeguard.yml`
+and these jobs for you, when `lefthook.yml` has no `pre-commit` or `pre-push`
+hooks yet.
+
 The pull request check, in
 [.github/workflows/translations.yml](.github/workflows/translations.yml):
 
@@ -90,7 +94,7 @@ commit again. This time it goes through:
 
 ```text
 ┃  translations ❯
-✔ No new translation issues since the last commit.
+✓ No new translation issues since the last commit.
   2 existing issues are not shown. --all lists every issue.
 ```
 
